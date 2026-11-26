@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #048159;
+  --brand-logo: #10b981;
+  --brand-dark: #067455;
+  --brand-deep: #035840;
+  --brand-tint: #f0fdf4;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #1E293B;
+  font-family: Inter, "Helvetica Neue", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+::selection {
+  background: var(--brand);
+  color: #ffffff;
+}
+
+@layer components {
+
+  /* Container */
+  .container-app {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-10;
+  }
+
+  /* Section spacing - clean & breathable */
+  .section {
+    @apply py-16 md:py-24;
+  }
+
+  .section-tight {
+    @apply py-10 md:py-16;
+  }
+
+  /* Buttons - sleek pill shape from Nebius */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-medium text-sm transition-all duration-200 rounded-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-primary {
+    @apply btn px-6 py-2.5 text-white shadow-sm;
+    background: var(--brand);
+  }
+
+  .btn-primary:hover {
+    background: var(--brand-dark);
+    @apply shadow-md -translate-y-0.5;
+  }
+
+  .btn-dark {
+    @apply btn px-6 py-2.5 bg-slate-900 text-white hover:bg-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply btn px-6 py-2.5 bg-white text-slate-800 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 shadow-sm hover:-translate-y-0.5;
+  }
+
+  .btn-ghost {
+    @apply btn px-4 py-2 text-slate-700 hover:text-slate-800 hover:bg-slate-100/80;
+  }
+
+  .btn-lg {
+    @apply px-7 py-3 text-base font-medium rounded-xl;
+  }
+
+  /* Cards - modern 20px-24px rounded corners with clean border and soft shadow */
+  .card {
+    @apply bg-white border border-slate-200/90 rounded-[20px] p-6 sm:p-7 transition-all duration-200 shadow-sm;
+  }
+
+  .card-hover {
+    @apply hover:border-slate-300 hover:shadow-card-hover hover:-translate-y-1;
+  }
+
+  /* Eyebrow label */
+  .eyebrow {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider mb-2.5;
+    color: var(--brand);
+  }
+
+  /* Section header pattern */
+  .section-heading {
+    @apply text-h2 font-semibold text-slate-800 tracking-tight;
+  }
+
+  .section-sub {
+    @apply mt-4 text-base md:text-lg text-slate-600 max-w-3xl leading-relaxed;
+  }
+
+  /* Inputs */
+  .input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 placeholder-slate-400 text-sm shadow-sm transition-all duration-150;
+    @apply focus:outline-none focus:ring-2 focus:ring-brand-500/25 focus:border-brand-500;
+  }
+
+  .label {
+    @apply block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2;
+  }
+
+  /* Shimmer skeleton */
+  .shimmer {
+    background: linear-gradient(90deg, #F1F5F9 0%, #F8FAFC 50%, #F1F5F9 100%);
+    background-size: 200% 100%;
+    @apply animate-shimmer rounded-xl;
+  }
+
+  /* Icon badge */
+  .icon-badge {
+    @apply inline-flex items-center justify-center w-11 h-11 rounded-xl transition-transform duration-200;
+    background: var(--brand-tint);
+    color: var(--brand);
+  }
+
+  /* Stat block */
+  .stat-num {
+    @apply text-3xl md:text-4xl font-semibold tracking-tight text-slate-800;
+  }
+
+  .stat-label {
+    @apply mt-1.5 text-sm text-slate-600 font-normal leading-snug;
+  }
+
+  /* Pill / chip - Nebius pill badges */
+  .chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-white/95 text-slate-700 shadow-sm backdrop-blur-sm;
+  }
+
+  .chip-brand {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold text-brand-800 shadow-sm;
+    background: var(--brand-tint);
+  }
+
+  /* Subpage Header Hero Card (Image 2 design blueprint) */
+  .subpage-hero-card {
+    @apply relative overflow-hidden rounded-[24px] sm:rounded-[32px] border border-slate-200/80 bg-gradient-to-br from-brand-50/70 via-slate-50/90 to-emerald-50/40 p-6 sm:p-10 md:p-14 max-w-[1400px] mx-auto w-full;
+    box-shadow: 0 4px 24px -4px rgba(2, 32, 51, 0.06);
+  }
+
+  .subpage-hero-overlay {
+    @apply absolute inset-0 bg-gradient-to-r from-emerald-800/50 via-emerald-800/40 to-transparent;
+  }
+
+  /* Bullet list */
+  .bullet {
+    @apply flex items-start gap-3 text-slate-700 text-sm;
+  }
+}
+
+/* Marquee strip */
+.marquee-track {
+  @apply animate-marquee whitespace-nowrap;
+}
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .grid-fade {
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(15, 23, 42, 0.06) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+
+  .brand-bg {
+    background-color: var(--brand);
+  }
+
+  .brand-text {
+    color: var(--brand);
+  }
+
+  .brand-deep-bg {
+    background-color: var(--brand-deep);
+  }
+
+  .brand-tint-bg {
+    background-color: var(--brand-tint);
+  }
+}
