@@ -59,7 +59,7 @@ export default function CaseStudies() {
       <section className="pt-0 pb-8 bg-white">
         <div className="container-app max-w-[1500px]">
           {/* Main Hero Card */}
-          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-emerald-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
+          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-brand-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
             {/* 1. Background Image Layer */}
             <img
               src={subpage_hero_image}
@@ -67,27 +67,27 @@ export default function CaseStudies() {
               className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
             />
 
-            {/* 2. Emerald Gradient Overlay */}
-            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+            {/* 2. Brand Gradient Overlay */}
+            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
-            {/* Ambient Emerald Glows */}
+            {/* Ambient Brand Glows */}
             <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
             {/* 3. Foreground Content */}
             <div className="relative z-10 max-w-6xl">
               {/* Pill badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 Selected Work & Impact
               </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
                 Engagements that moved real pipeline.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-4xl font-normal">
                 A small sample of work where the program made it past the deck and into measurable revenue impact. Full case studies and reference calls available on request.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-xl inline-flex items-center gap-2">
+                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-lg inline-flex items-center gap-2">
                   Request full case studies <ArrowRight size={14} />
                 </Link>
               </div>
@@ -123,12 +123,12 @@ export default function CaseStudies() {
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {items.map((cs) => (
-                <article key={cs.id} className="card card-hover flex flex-col p-7 rounded-[24px] border border-slate-200/90 bg-white">
+                <article key={cs.id} className="card card-hover flex flex-col p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-white">
                   <div className="flex items-center justify-between mb-4">
                     <span className="chip-brand">{cs.sector}</span>
                     <TrendingUp size={18} className="brand-text" />
                   </div>
-                  <h2 className="text-xl font-semibold text-slate-800">{cs.client}</h2>
+                  <h2 className="text-lg font-semibold text-slate-800">{cs.client}</h2>
                   <h3 className="mt-2 text-base font-semibold text-slate-800 leading-snug">{cs.headline}</h3>
                   <p className="mt-3 text-sm text-slate-600 leading-relaxed flex-1">{cs.summary}</p>
 

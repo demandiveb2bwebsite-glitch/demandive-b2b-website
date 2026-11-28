@@ -40,7 +40,7 @@ export default function Testimonials() {
             <><SkeletonCard /><SkeletonCard /><SkeletonCard /></>
           ) : (
             items.slice(0, 6).map((t) => (
-              <figure key={t.id} className="card card-hover flex flex-col h-full p-7 rounded-[24px] border border-slate-200/90 bg-gradient-to-b from-white via-white to-slate-50/40">
+              <figure key={t.id} className="card card-hover flex flex-col h-full p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-gradient-to-b from-white via-white to-slate-50/40">
                 <div className="flex items-center justify-between mb-5">
                   <div className="flex gap-1 text-amber-400">
                     {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={15} fill="currentColor" />)}
@@ -53,7 +53,7 @@ export default function Testimonials() {
                   "{t.quote}"
                 </blockquote>
                 <figcaption className="mt-6 pt-5 border-t border-slate-100 flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-full bg-gradient-to-br from-brand-500 to-emerald-700 flex items-center justify-center text-white text-sm font-semibold shadow-sm">
+                  <div className="w-11 h-11 rounded-full bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white text-sm font-semibold shadow-sm">
                     {t.name?.charAt(0) || '?'}
                   </div>
                   <div>

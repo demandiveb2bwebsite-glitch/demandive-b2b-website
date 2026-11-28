@@ -5,25 +5,25 @@ export default function CTA() {
   return (
     <section className="section py-16 md:py-24">
       <div className="container-app">
-        <div className="relative rounded-[28px] md:rounded-[36px] overflow-hidden bg-emerald-950/80 text-white p-8 sm:p-12 md:p-16 shadow-nebius-hover">
+        <div className="relative rounded-[28px] md:rounded-[36px] overflow-hidden bg-brand-950/80 text-white p-8 sm:p-12 md:p-16 shadow-nebius-hover">
 
           {/* 1. Background Image Layer */}
           <img
-            src="https://i.pinimg.com/1200x/d0/1d/3d/d01d3dfaedbd6f2ea275eda1afbad6e9.jpg" // Replace with your image path (e.g., your dark emerald ribbon wave image)
+            src="https://i.pinimg.com/1200x/d0/1d/3d/d01d3dfaedbd6f2ea275eda1afbad6e9.jpg" // Replace with your image path (e.g., your dark brand ribbon wave image)
             alt=""
             className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
           />
 
-          {/* 2. Emerald Gradient Overlay (keeps white text readable while showing the right side of the image) */}
-          <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+          {/* 2. Brand Gradient Overlay (keeps white text readable while showing the right side of the image) */}
+          <div className="absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
           <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-          <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+          <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
           {/* 3. Foreground Content (z-10 keeps it above all background layers) */}
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 Start Your Journey
               </div>
               <h2 className="text-h2 font-semibold tracking-tight text-balance leading-tight text-white">
@@ -39,17 +39,17 @@ export default function CTA() {
                   'Zero retainers or lock-in',
                 ].map((b) => (
                   <li key={b} className="flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-emerald-300 shrink-0" />
+                    <CheckCircle2 size={16} className="text-brand-300 shrink-0" />
                     <span>{b}</span>
                   </li>
                 ))}
               </ul>
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3.5">
-              <Link to="/contact" className="btn btn-lg bg-white text-slate-800 hover:bg-slate-100 shadow-md rounded-xl font-medium justify-center">
+              <Link to="/contact" className="btn btn-lg bg-white text-slate-800 hover:bg-slate-100 shadow-md rounded-lg font-medium justify-center">
                 Book a meeting <ArrowRight size={16} />
               </Link>
-              <a href="mailto:hello@demandive.com" className="btn btn-lg border border-white/30 bg-white/5 backdrop-blur-sm text-white hover:bg-white/15 rounded-xl font-medium justify-center">
+              <a href="mailto:hello@demandive.com" className="btn btn-lg border border-white/30 bg-white/5 backdrop-blur-sm text-white hover:bg-white/15 rounded-lg font-medium justify-center">
                 Email us directly
               </a>
             </div>
@@ -83,12 +83,12 @@ export default function CTA() {
 //             }}
 //           />
 //           <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-40 blur-3xl pointer-events-none" />
-//           <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+//           <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
 //           <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 //             <div className="lg:col-span-8">
 //               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-white/15 text-white backdrop-blur-md mb-4 border border-white/20">
-//                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-300" />
+//                 <span className="w-1.5 h-1.5 rounded-full bg-brand-300" />
 //                 Start Your Journey
 //               </span>
 //               <h2 className="text-h2 font-semibold tracking-tight text-balance leading-tight text-white">
@@ -104,17 +104,17 @@ export default function CTA() {
 //                   'Zero retainers or lock-in',
 //                 ].map((b) => (
 //                   <li key={b} className="flex items-center gap-2">
-//                     <CheckCircle2 size={16} className="text-emerald-300 shrink-0" />
+//                     <CheckCircle2 size={16} className="text-brand-300 shrink-0" />
 //                     <span>{b}</span>
 //                   </li>
 //                 ))}
 //               </ul>
 //             </div>
 //             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3.5">
-//               <Link to="/contact" className="btn btn-lg bg-white text-slate-800 hover:bg-slate-100 shadow-md rounded-xl font-medium justify-center">
+//               <Link to="/contact" className="btn btn-lg bg-white text-slate-800 hover:bg-slate-100 shadow-md rounded-lg font-medium justify-center">
 //                 Book a meeting <ArrowRight size={16} />
 //               </Link>
-//               <a href="mailto:hello@demandive.com" className="btn btn-lg border border-white/30 text-white hover:bg-white/15 rounded-xl font-medium justify-center">
+//               <a href="mailto:hello@demandive.com" className="btn btn-lg border border-white/30 text-white hover:bg-white/15 rounded-lg font-medium justify-center">
 //                 Email us directly
 //               </a>
 //             </div>

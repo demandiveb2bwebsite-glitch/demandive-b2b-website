@@ -24,8 +24,8 @@ export default function Home() {
       {/* <LogoCloud /> */}
       <Process />
       <Features />
-      {/* <Testimonials /> */}
       <TechStack />
+      <Testimonials />
       <FAQ />
       <CTA />
     </>

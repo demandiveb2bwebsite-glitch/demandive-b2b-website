@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --brand: #048159;
-  --brand-logo: #10b981;
-  --brand-dark: #067455;
-  --brand-deep: #035840;
-  --brand-tint: #f0fdf4;
+  --brand: #5ea929;
+  --brand-logo: #82d449;
+  --brand-dark: #428019;
+  --brand-deep: #275409;
+  --brand-tint: #f6fce9;
 }
 
 * {
@@ -23,7 +23,7 @@ body {
   background: #ffffff;
   color: #1E293B;
   font-family: Inter, "Helvetica Neue", Arial, Helvetica, sans-serif;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 400;
   line-height: 20px;
   font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
@@ -52,7 +52,7 @@ body {
 
   /* Buttons - sleek pill shape from Nebius */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 font-medium text-sm transition-all duration-200 rounded-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+    @apply inline-flex items-center justify-center gap-2 font-medium text-sm transition-all duration-200 rounded-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
   }
 
   .btn-primary {
@@ -78,12 +78,12 @@ body {
   }
 
   .btn-lg {
-    @apply px-7 py-3 text-base font-medium rounded-xl;
+    @apply px-7 py-3 text-base font-medium rounded-lg;
   }
 
   /* Cards - modern 20px-24px rounded corners with clean border and soft shadow */
   .card {
-    @apply bg-white border border-slate-200/90 rounded-[20px] p-6 sm:p-7 transition-all duration-200 shadow-sm;
+    @apply bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 transition-all duration-200 shadow-sm;
   }
 
   .card-hover {
@@ -96,7 +96,6 @@ body {
     color: var(--brand);
   }
 
-  /* Section header pattern */
   .section-heading {
     @apply text-h2 font-semibold text-slate-800 tracking-tight;
   }
@@ -107,7 +106,7 @@ body {
 
   /* Inputs */
   .input {
-    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 placeholder-slate-400 text-sm shadow-sm transition-all duration-150;
+    @apply w-full rounded-lg border border-slate-200 bg-white px-4 py-3 text-slate-800 placeholder-slate-400 text-sm shadow-sm transition-all duration-150;
     @apply focus:outline-none focus:ring-2 focus:ring-brand-500/25 focus:border-brand-500;
   }
 
@@ -119,12 +118,12 @@ body {
   .shimmer {
     background: linear-gradient(90deg, #F1F5F9 0%, #F8FAFC 50%, #F1F5F9 100%);
     background-size: 200% 100%;
-    @apply animate-shimmer rounded-xl;
+    @apply animate-shimmer rounded-lg;
   }
 
   /* Icon badge */
   .icon-badge {
-    @apply inline-flex items-center justify-center w-11 h-11 rounded-xl transition-transform duration-200;
+    @apply inline-flex items-center justify-center w-11 h-11 rounded-lg transition-transform duration-200;
     background: var(--brand-tint);
     color: var(--brand);
   }
@@ -140,22 +139,22 @@ body {
 
   /* Pill / chip - Nebius pill badges */
   .chip {
-    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-white/95 text-slate-700 shadow-sm backdrop-blur-sm;
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-medium bg-white/95 text-slate-700 shadow-sm backdrop-blur-sm;
   }
 
   .chip-brand {
-    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold text-brand-800 shadow-sm;
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold text-brand-800 shadow-sm;
     background: var(--brand-tint);
   }
 
   /* Subpage Header Hero Card (Image 2 design blueprint) */
   .subpage-hero-card {
-    @apply relative overflow-hidden rounded-[24px] sm:rounded-[32px] border border-slate-200/80 bg-gradient-to-br from-brand-50/70 via-slate-50/90 to-emerald-50/40 p-6 sm:p-10 md:p-14 max-w-[1400px] mx-auto w-full;
+    @apply relative overflow-hidden rounded-2xl sm:rounded-3xl border border-slate-200/80 bg-gradient-to-br from-brand-50/70 via-slate-50/90 to-brand-50/40 p-6 sm:p-10 md:p-14 max-w-[1400px] mx-auto w-full;
     box-shadow: 0 4px 24px -4px rgba(2, 32, 51, 0.06);
   }
 
   .subpage-hero-overlay {
-    @apply absolute inset-0 bg-gradient-to-r from-emerald-800/50 via-emerald-800/40 to-transparent;
+    @apply absolute inset-0 bg-gradient-to-r from-brand-800/50 via-brand-800/40 to-transparent;
   }
 
   /* Bullet list */

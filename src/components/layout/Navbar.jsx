@@ -126,7 +126,7 @@ export default function Navbar() {
               {/* <Link to="/contact" className="text-sm font-medium text-slate-700 hover:text-slate-800 px-3 py-1.5 transition-colors">
                 Contact sales
               </Link> */}
-              <Link to="/contact" className="btn-dark px-5 py-2 text-sm font-medium rounded-xl shadow-sm hover:shadow transition-all">
+              <Link to="/contact" className="btn-dark px-5 py-2 text-sm font-medium rounded-lg shadow-sm hover:shadow transition-all">
                 Book a meeting
               </Link>
             </div>
@@ -155,12 +155,12 @@ export default function Navbar() {
                 {/* Left Main Panel: Core Services */}
                 <div className="col-span-8 p-7 sm:p-8">
                   <div className="flex items-center justify-between mb-5">
-                    <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
+                    <span className="text-xs font-bold uppercase tracking-wider text-brand-700">
                       Core Services
                     </span>
                     <Link
                       to="/services"
-                      className="text-xs font-semibold text-slate-600 hover:text-emerald-700 inline-flex items-center gap-1 transition-colors"
+                      className="text-xs font-semibold text-slate-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors"
                     >
                       All services <ArrowRight size={12} />
                     </Link>
@@ -173,13 +173,13 @@ export default function Navbar() {
                         <Link
                           key={s.slug}
                           to={`/services/${s.slug}`}
-                          className="group flex items-start gap-3.5 p-3 rounded-2xl hover:bg-emerald-50/60 transition-colors"
+                          className="group flex items-start gap-3.5 p-3 rounded-2xl hover:bg-brand-50/60 transition-colors"
                         >
-                          <span className="mt-0.5 w-8 h-8 rounded-lg bg-emerald-900 text-white flex items-center justify-center shrink-0 shadow-2xs group-hover:bg-emerald-800 transition-colors">
+                          <span className="mt-0.5 w-8 h-8 rounded-lg bg-brand-900 text-white flex items-center justify-center shrink-0 shadow-2xs group-hover:bg-brand-800 transition-colors">
                             <ServiceIcon size={15} />
                           </span>
                           <div>
-                            <p className="text-sm font-semibold text-slate-950 group-hover:text-emerald-700 transition-colors">
+                            <p className="text-sm font-semibold text-slate-950 group-hover:text-brand-700 transition-colors">
                               {s.name}
                             </p>
                             <p className="mt-0.5 text-xs text-slate-600 leading-relaxed">
@@ -195,12 +195,12 @@ export default function Navbar() {
                 {/* Right Side Panel: Custom Solutions */}
                 <div className="col-span-4 border-l border-slate-200/80 bg-slate-50/70 p-7 sm:p-8 flex flex-col justify-between">
                   <div>
-                    <div className="rounded-2xl bg-emerald-950 text-white p-5 mb-5">
+                    <div className="rounded-2xl bg-brand-950 text-white p-5 mb-5">
                       <div className="flex items-center gap-2.5 mb-2">
-                        <span className="w-7 h-7 rounded-lg bg-emerald-800 text-white flex items-center justify-center shrink-0">
+                        <span className="w-7 h-7 rounded-lg bg-brand-800 text-white flex items-center justify-center shrink-0">
                           <Compass size={14} />
                         </span>
-                        <span className="eyebrow text-emerald-300">Custom Solutions</span>
+                        <span className="eyebrow text-brand-300">Custom Solutions</span>
                       </div>
 
                       {custom.length > 0 ? (
@@ -209,19 +209,19 @@ export default function Navbar() {
                             <li key={c.id}>
                               <Link
                                 to={`/solutions/${c.slug}`}
-                                className="group flex items-center justify-between text-sm text-emerald-50 hover:text-white transition-colors"
+                                className="group flex items-center justify-between text-sm text-brand-50 hover:text-white transition-colors"
                               >
                                 <span>{c.title}</span>
                                 <ArrowRight
                                   size={13}
-                                  className="text-emerald-400 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all"
+                                  className="text-brand-400 opacity-75 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all"
                                 />
                               </Link>
                             </li>
                           ))}
                         </ul>
                       ) : (
-                        <p className="mt-2.5 text-xs text-emerald-100/85 leading-relaxed">
+                        <p className="mt-2.5 text-xs text-brand-100/85 leading-relaxed">
                           Tailored programs built for your specific ICP, vertical, or growth stage.
                         </p>
                       )}
@@ -230,10 +230,10 @@ export default function Navbar() {
 
                   <Link
                     to="/contact"
-                    className="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-slate-950 hover:border-emerald-500/60 hover:text-emerald-700 transition-colors"
+                    className="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-slate-950 hover:border-brand-500/60 hover:text-brand-700 transition-colors"
                   >
                     <span>Get a custom proposal</span>
-                    <ArrowRight size={14} className="text-emerald-700" />
+                    <ArrowRight size={14} className="text-brand-700" />
                   </Link>
                 </div>
               </div>
@@ -292,7 +292,7 @@ export default function Navbar() {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="btn-dark btn-lg w-full rounded-xl shadow-md flex items-center justify-center gap-2 font-medium"
+                className="btn-dark btn-lg w-full rounded-lg shadow-md flex items-center justify-center gap-2 font-medium"
               >
                 Book a meeting <ArrowRight size={16} />
               </Link>

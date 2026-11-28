@@ -31,7 +31,7 @@ const STEPS = [
     Icon: Award,
     t: 'Handover',
     d: 'At month six, your in-house team owns the engine. Full playbooks, learnings and relationships transferred.',
-    cardClass: 'bg-emerald-200/70 border-emerald-200/70 hover:border-emerald-300',
+    cardClass: 'bg-brand-200/70 border-brand-200/70 hover:border-brand-300',
     numClass: 'text-gray-300 group-hover:text-gray-400/50',
   },
 ]
@@ -43,19 +43,19 @@ export default function Process() {
         <SectionHeading
           eyebrow="How we work"
           title="A proven 4-step engagement process"
-          subtitle="Every engagement follows the same structured workflow — built for transparency, measurable outcomes, and a clean handover at the end."
+          subtitle="Every engagement follows the same structured workflow - built for transparency, measurable outcomes, and a clean handover at the end."
         />
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
           {STEPS.map(({ n, Icon, t, d, cardClass, numClass }) => (
             <div
               key={n}
-              className={`group relative overflow-hidden p-7 sm:p-8 rounded-[28px] transition-colors flex flex-col justify-between min-h-[290px] ${cardClass}`}
+              className={`group relative overflow-hidden p-4 sm:p-5 rounded-2xl transition-colors flex flex-col justify-between md:min-h-[290px] ${cardClass}`}
             >
               {/* Top content: title + description */}
               <div className="relative z-10">
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <h3 className="text-lg font-bold tracking-tight text-slate-900">
+                  <h3 className="text-lg font-semibold tracking-tight text-slate-900">
                     {t}
                   </h3>
                   <Icon size={18} className="text-slate-700/80 shrink-0" />
@@ -123,12 +123,12 @@ export default function Process() {
 //           {STEPS.map(({ n, Icon, t, d }) => (
 //             <div
 //               key={n}
-//               className="relative overflow-hidden p-7 sm:p-8 rounded-[28px] bg-emerald-50/75 border border-emerald-50/50 hover:border-emerald-50/50 transition-colors flex flex-col justify-between min-h-[290px]"
+//               className="relative overflow-hidden p-7 sm:p-8 rounded-[28px] bg-brand-50/75 border border-brand-50/50 hover:border-brand-50/50 transition-colors flex flex-col justify-between min-h-[290px]"
 //             >
-//               {/* Top content: compact emerald icon badge + title + description */}
+//               {/* Top content: compact brand icon badge + title + description */}
 //               <div className="relative z-10">
 //                 <div className="flex items-center gap-3 mb-2">
-//                   {/* <div className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/90 border border-emerald-200/80 text-emerald-700 shadow-2xs">
+//                   {/* <div className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/90 border border-brand-200/80 text-brand-700 shadow-2xs">
 //                     <Icon size={18} />
 //                   </div> */}
 //                   <h3 className="text-lg font-semibold tracking-tight text-slate-800">
@@ -143,7 +143,7 @@ export default function Process() {
 
 //               {/* Bottom-left large step number matching the reference card style */}
 //               <div className="relative z-10 pt-4 select-none">
-//                 <span className="block text-5xl sm:text-6xl font-extrabold leading-none tracking-tighter text-emerald-600/20 group-hover:text-emerald-600/30 transition-colors">
+//                 <span className="block text-5xl sm:text-6xl font-extrabold leading-none tracking-tighter text-brand-600/20 group-hover:text-brand-600/30 transition-colors">
 //                   {Number(n)}
 //                 </span>
 //               </div>

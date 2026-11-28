@@ -15,7 +15,7 @@ const POSTS = [
 
 const CAT_COLORS = {
   Fieldnote: 'bg-blue-50 text-blue-700 border-blue-200',
-  Playbook: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  Playbook: 'bg-brand-50 text-brand-700 border-brand-200',
   Opinion: 'bg-amber-50 text-amber-700 border-amber-200',
   Research: 'bg-violet-50 text-violet-700 border-violet-200',
 }
@@ -56,7 +56,7 @@ export default function Resources() {
       <section className="pt-0 pb-8 bg-white">
         <div className="container-app max-w-[1500px]">
           {/* Main Hero Card */}
-          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-emerald-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
+          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-brand-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
             {/* 1. Background Image Layer */}
             <img
               src={subpage_hero_image}
@@ -64,27 +64,27 @@ export default function Resources() {
               className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
             />
 
-            {/* 2. Emerald Gradient Overlay */}
-            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+            {/* 2. Brand Gradient Overlay */}
+            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
-            {/* Ambient Emerald Glows */}
+            {/* Ambient Brand Glows */}
             <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
             {/* 3. Foreground Content */}
             <div className="relative z-10 max-w-6xl">
               {/* Pill badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 Knowledge & Playbooks
               </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
                 Playbooks, fieldnotes & research.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-4xl font-normal">
                 Practical notes on B2B demand - written by the people doing the work, not the marketing team. Infrequent on purpose.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <a href="#articles" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-xl inline-flex items-center gap-2">
+                <a href="#articles" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-lg inline-flex items-center gap-2">
                   Explore library <ArrowRight size={14} />
                 </a>
               </div>
@@ -113,8 +113,8 @@ export default function Resources() {
       <section id="articles" className="section bg-slate-50/60 border-y border-slate-100 pt-10">
         <div className="container-app">
           {/* Featured post */}
-          <article className="card card-hover lg:flex items-stretch p-0 overflow-hidden mb-10 rounded-[28px] border border-slate-200/90 bg-white">
-            <div className="lg:w-2/5 bg-emerald-100 p-8 sm:p-10 md:p-12 flex flex-col justify-center">
+          <article className="card card-hover lg:flex items-stretch p-0 overflow-hidden mb-10 rounded-[20px] sm:rounded-[24px] border border-slate-200/90 bg-white">
+            <div className="lg:w-2/5 bg-brand-100 p-5 sm:p-7 md:p-9 flex flex-col justify-center">
               <span className={`chip ${CAT_COLORS[POSTS[0].cat]} self-start`}>{POSTS[0].cat}</span>
               <h2 className="mt-5 text-2xl md:text-3xl font-semibold text-slate-800 leading-tight">{POSTS[0].title}</h2>
             </div>
@@ -136,7 +136,7 @@ export default function Resources() {
           {/* Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {POSTS.slice(1).map((p, i) => (
-              <article key={i} className="card card-hover flex flex-col p-7 rounded-[24px] border border-slate-200/90 bg-white">
+              <article key={i} className="card card-hover flex flex-col p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-white">
                 <span className={`chip ${CAT_COLORS[p.cat]} self-start mb-4`}>{p.cat}</span>
                 <h2 className="text-lg font-semibold text-slate-800 leading-snug">{p.title}</h2>
                 <p className="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">{p.excerpt}</p>
@@ -149,7 +149,7 @@ export default function Resources() {
           </div>
 
           <p className="mt-12 text-center text-xs md:text-sm text-slate-500 font-medium">
-            More posts as we write them. We publish when we have something useful to say — never on an artificial schedule.
+            More posts as we write them. We publish when we have something useful to say - never on an artificial schedule.
           </p>
         </div>
       </section>

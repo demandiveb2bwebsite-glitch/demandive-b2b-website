@@ -104,7 +104,7 @@ export default function Marquee() {
 //                             key={i}
 //                             className="flex items-center text-xs font-semibold text-slate-700 px-6 uppercase tracking-wider"
 //                         >
-//                             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 mr-5" />
+//                             <span className="h-1.5 w-1.5 rounded-full bg-brand-500 mr-5" />
 //                             {item}
 //                         </span>
 //                     ))}

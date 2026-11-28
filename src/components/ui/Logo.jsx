@@ -33,9 +33,9 @@ export default function Logo({ className = '', variant = 'dark' }) {
 //  * Demandive B2B Logo Component
 //  * Precision vector SVG rendering with light and dark mode support.
 //  * Colors:
-//  * - Logo Green: #5DA704
-//  * - Emerald Green: #059669
-//  * - Deep Green: #176B2C
+//  * - Logo Brand: #5DA704
+//  * - Brand Brand: #059669
+//  * - Deep Brand: #176B2C
 //  */
 // export default function Logo({ className = '', variant = 'dark' }) {
 //   const isLight = variant === 'light'
@@ -60,25 +60,25 @@ export default function Logo({ className = '', variant = 'dark' }) {
 //           <rect x="0.5" y="0.5" width="39" height="39" rx="9.5" stroke={isLight ? 'rgba(255,255,255,0.15)' : '#DCFCE7'} />
 
 //           {/* Dynamic Faceted "D" Brand Mark */}
-//           {/* Left Vertical Spine in Emerald Green */}
+//           {/* Left Vertical Spine in Brand Brand */}
 //           <path
 //             d="M11 9.5C11 8.67157 11.6716 8 12.5 8H16C17.1046 8 18 8.89543 18 10V30C18 31.1046 17.1046 32 16 32H12.5C11.6716 32 11 31.3284 11 30.5V9.5Z"
 //             fill="#059669"
 //           />
 
-//           {/* Upper Dynamic Curve in Logo Green #5DA704 */}
+//           {/* Upper Dynamic Curve in Logo Brand #5DA704 */}
 //           <path
 //             d="M18 8H22C26.9706 8 31 12.0294 31 17C31 18.2 30.76 19.35 30.33 20.4L23.5 17L18 19V8Z"
 //             fill="#5DA704"
 //           />
 
-//           {/* Lower Dynamic Growth Wedge in Deep Green #176B2C */}
+//           {/* Lower Dynamic Growth Wedge in Deep Brand #176B2C */}
 //           <path
 //             d="M18 21L23.5 17L30.33 20.4C29.6 22.18 28.34 23.71 26.73 24.78L22 28H18V21Z"
 //             fill="#176B2C"
 //           />
 
-//           {/* Base Anchor in Emerald #059669 */}
+//           {/* Base Anchor in Brand #059669 */}
 //           <path
 //             d="M18 28H22C24.5 28 26.5 29.5 26.5 32H18V28Z"
 //             fill="#059669"

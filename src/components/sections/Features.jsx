@@ -23,7 +23,7 @@ export default function Features() {
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12">
           {FEATURES.map(({ Icon, t, d }) => (
             <div key={t} className="group flex flex-col items-start">
-              <div className="mb-4 text-emerald-700 transition-transform duration-200 group-hover:-translate-y-0.5">
+              <div className="mb-4 text-brand-700 transition-transform duration-200 group-hover:-translate-y-0.5">
                 <Icon size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-lg font-semibold tracking-tight text-slate-800">

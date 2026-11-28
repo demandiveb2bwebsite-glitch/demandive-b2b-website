@@ -77,7 +77,7 @@ export default function Contact() {
       <section className="pt-0 pb-8 bg-white">
         <div className="container-app max-w-[1500px]">
           {/* Main Hero Card */}
-          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-emerald-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
+          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-brand-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
             {/* 1. Background Image Layer */}
             <img
               src={subpage_hero_image}
@@ -85,20 +85,20 @@ export default function Contact() {
               className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
             />
 
-            {/* 2. Emerald Gradient Overlay */}
-            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+            {/* 2. Brand Gradient Overlay */}
+            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
-            {/* Ambient Emerald Glows */}
+            {/* Ambient Brand Glows */}
             <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
             {/* 3. Foreground Content */}
             <div className="relative z-10 max-w-6xl">
               {/* Pill badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 Open for new engagements
               </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
                 Let's talk about your pipeline.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-4xl">
@@ -132,7 +132,7 @@ export default function Contact() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
             {/* Form */}
             <div className="lg:col-span-7">
-              <div className="card p-7 sm:p-9 md:p-10 rounded-[28px] border border-slate-200/90 shadow-sm bg-white">
+              <div className="card p-5 sm:p-6 md:p-8 rounded-[20px] border border-slate-200/90 shadow-sm bg-white">
                 {!formEnabled ? (
                   <div className="text-center py-8">
                     <AlertCircle size={32} className="text-amber-500 mx-auto" />
@@ -144,18 +144,18 @@ export default function Contact() {
                     <div className="inline-flex items-center justify-center w-16 h-16 rounded-full brand-tint-bg mb-4">
                       <CheckCircle2 size={32} className="brand-text" />
                     </div>
-                    <h3 className="text-2xl font-semibold text-slate-800">Thanks — we'll be in touch</h3>
+                    <h3 className="text-2xl font-semibold text-slate-800">Thanks - we'll be in touch</h3>
                     <p className="mt-3 text-slate-600 max-w-md mx-auto leading-relaxed text-sm md:text-base">
                       A real human will read your note and reply within one working day with clarifying questions or a calendar link.
                     </p>
-                    <button onClick={() => setStatus('idle')} className="btn-secondary mt-7 rounded-xl font-medium px-6 py-2.5">
+                    <button onClick={() => setStatus('idle')} className="btn-secondary mt-7 rounded-lg font-medium px-6 py-2.5">
                       Send another message
                     </button>
                   </div>
                 ) : (
                   <form onSubmit={submit} className="space-y-6">
                     <div>
-                      <h2 className="text-2xl font-semibold text-slate-800 tracking-tight">Start the conversation</h2>
+                      <h2 className="text-xl font-semibold text-slate-800 tracking-tight">Start the conversation</h2>
                       <p className="mt-1 text-sm text-slate-500">Tell us a bit about your target accounts and current sales motion.</p>
                     </div>
 
@@ -217,7 +217,7 @@ export default function Contact() {
                     <button
                       type="submit"
                       disabled={status === 'submitting'}
-                      className="btn-dark btn-lg w-full rounded-xl font-medium disabled:opacity-60 shadow-md"
+                      className="btn-dark btn-lg w-full rounded-lg font-medium disabled:opacity-60 shadow-md"
                     >
                       {status === 'submitting' ? 'Sending…' : <>Send message <Send size={15} /></>}
                     </button>
@@ -232,7 +232,7 @@ export default function Contact() {
 
             {/* Sidebar */}
             <aside className="lg:col-span-5 space-y-5">
-              <div className="card p-7 rounded-[28px] border border-slate-200/90 shadow-sm bg-white">
+              <div className="card p-4 sm:p-5 rounded-2xl border border-slate-200/90 shadow-sm bg-white">
                 <h3 className="text-base font-semibold text-slate-800 tracking-tight">Get in touch directly</h3>
                 <ul className="mt-5 space-y-5">
                   {contact.email && (
@@ -271,12 +271,12 @@ export default function Contact() {
                 </ul>
               </div>
 
-              <div className="card p-7 rounded-[28px] brand-tint-bg border-brand-200/80 shadow-sm">
+              <div className="card p-4 sm:p-5 rounded-2xl brand-tint-bg border-brand-200/80 shadow-sm">
                 <h3 className="text-base font-semibold text-slate-800 tracking-tight">Prefer to skip the form?</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
                   Book a 30-minute consultation directly with our senior pipeline team.
                 </p>
-                <a href={contact.email ? `mailto:${contact.email}` : '#'} className="btn-dark mt-5 w-full rounded-xl font-medium justify-center">
+                <a href={contact.email ? `mailto:${contact.email}` : '#'} className="btn-dark mt-5 w-full rounded-lg font-medium justify-center">
                   Email us directly <Mail size={14} />
                 </a>
               </div>

@@ -49,32 +49,32 @@ export default function Footer() {
             <h3 className="text-sm font-bold text-slate-950">Services</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-700 font-medium">
               <li>
-                <Link to="/services/appointment-generation" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services/appointment-generation" className="hover:text-brand-700 transition-colors">
                   Appointment Generation
                 </Link>
               </li>
               <li>
-                <Link to="/services/lead-generation" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services/lead-generation" className="hover:text-brand-700 transition-colors">
                   Lead Generation
                 </Link>
               </li>
               <li>
-                <Link to="/services/demand-generation" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services/demand-generation" className="hover:text-brand-700 transition-colors">
                   Demand Generation
                 </Link>
               </li>
               <li>
-                <Link to="/services/bant" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services/bant" className="hover:text-brand-700 transition-colors">
                   BANT Leads
                 </Link>
               </li>
               <li>
-                <Link to="/services/content-syndication" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services/content-syndication" className="hover:text-brand-700 transition-colors">
                   Content Syndication
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-emerald-700 transition-colors">
+                <Link to="/services" className="hover:text-brand-700 transition-colors">
                   All services
                 </Link>
               </li>
@@ -86,27 +86,27 @@ export default function Footer() {
             <h3 className="text-sm font-bold text-slate-950">Company</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-700 font-medium">
               <li>
-                <Link to="/about" className="hover:text-emerald-700 transition-colors">
+                <Link to="/about" className="hover:text-brand-700 transition-colors">
                   About us
                 </Link>
               </li>
               <li>
-                <Link to="/brochure" className="hover:text-emerald-700 transition-colors">
+                <Link to="/brochure" className="hover:text-brand-700 transition-colors">
                   Brochure
                 </Link>
               </li>
               <li>
-                <Link to="/case-studies" className="hover:text-emerald-700 transition-colors">
+                <Link to="/case-studies" className="hover:text-brand-700 transition-colors">
                   Case studies
                 </Link>
               </li>
               <li>
-                <Link to="/resources" className="hover:text-emerald-700 transition-colors">
+                <Link to="/resources" className="hover:text-brand-700 transition-colors">
                   Resources
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-emerald-700 transition-colors">
+                <Link to="/contact" className="hover:text-brand-700 transition-colors">
                   Contact
                 </Link>
               </li>
@@ -119,23 +119,23 @@ export default function Footer() {
             <ul className="mt-4 space-y-3 text-sm text-slate-700 font-medium">
               {contact.email && (
                 <li className="flex items-start gap-2.5">
-                  <Mail size={15} className="mt-0.5 text-emerald-700 shrink-0" />
-                  <a href={`mailto:${contact.email}`} className="hover:text-emerald-700 break-all transition-colors">
+                  <Mail size={15} className="mt-0.5 text-brand-700 shrink-0" />
+                  <a href={`mailto:${contact.email}`} className="hover:text-brand-700 break-all transition-colors">
                     {contact.email}
                   </a>
                 </li>
               )}
               {contact.phone && (
                 <li className="flex items-start gap-2.5">
-                  <Phone size={15} className="mt-0.5 text-emerald-700 shrink-0" />
-                  <a href={`tel:${contact.phone}`} className="hover:text-emerald-700 transition-colors">
+                  <Phone size={15} className="mt-0.5 text-brand-700 shrink-0" />
+                  <a href={`tel:${contact.phone}`} className="hover:text-brand-700 transition-colors">
                     {contact.phone}
                   </a>
                 </li>
               )}
               {contact.address && (
                 <li className="flex items-start gap-2.5">
-                  <MapPin size={15} className="mt-0.5 text-emerald-700 shrink-0" />
+                  <MapPin size={15} className="mt-0.5 text-brand-700 shrink-0" />
                   <span className="break-words">{contact.address}</span>
                 </li>
               )}

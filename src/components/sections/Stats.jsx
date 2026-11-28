@@ -23,7 +23,7 @@ export default function Stats() {
       <div className="container-app space-y-10">
 
         {/* Main Grayish Card Container */}
-        <div className="rounded-[28px] md:rounded-[32px] bg-gray-100 p-7 sm:p-10 md:p-12">
+        <div className="rounded-[24px] md:rounded-[28px] bg-gray-100 p-5 sm:p-8 md:p-10">
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-10 xl:gap-12 items-center">
 
             {/* Left Column: Text Content */}
@@ -31,7 +31,7 @@ export default function Stats() {
               <div className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 RELIABLE PERFORMANCE AT SCALE
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-slate-800 leading-[1.12]">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight text-slate-800 leading-[1.12]">
                 Measurable Outbound Pipeline Outcomes
               </h2>
               <p className="text-base md:text-lg text-slate-600 leading-relaxed max-w-2xl">
@@ -55,12 +55,12 @@ export default function Stats() {
               {STATS.map((s, i) => (
                 <div
                   key={i}
-                  className="flex flex-col items-center justify-center text-center bg-emerald-700/80 px-5 py-4 rounded-[20px] md:rounded-[24px] shadow-sm"
+                  className="flex flex-col items-center justify-center text-center bg-brand-700/80 px-4 py-4 rounded-[16px] md:rounded-[20px] shadow-sm"
                 >
-                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-none">
+                  <div className="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-none">
                     {s.n}
                   </div>
-                  <div className="mt-1.5 text-xs sm:text-sm font-medium text-emerald-100 leading-snug max-w-xs">
+                  <div className="mt-1.5 text-xs sm:text-sm font-medium text-brand-100 leading-snug max-w-xs">
                     {s.l}
                   </div>
                 </div>
@@ -72,11 +72,11 @@ export default function Stats() {
 
         {/* Cumulative Delivery Milestones Strip */}
         <div>
-          <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-slate-800 leading-[1.12] py-6">
+          <h2 className="text-center text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight text-slate-800 leading-[1.12] py-6">
             Cumulative Delivery Milestones
           </h2>
-          <div className="rounded-[24px] md:rounded-[28px] bg-emerald-700/80 p-6 sm:p-8 md:p-10">
-            {/* <div className="text-xs font-semibold uppercase tracking-wider text-emerald-100 mb-6 text-center md:text-left">
+          <div className="rounded-[20px] md:rounded-[24px] bg-brand-700/80 px-4 py-6 sm:p-8 md:p-10">
+            {/* <div className="text-xs font-semibold uppercase tracking-wider text-brand-100 mb-6 text-center md:text-left">
               Cumulative Delivery Milestones
             </div> */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -86,10 +86,10 @@ export default function Stats() {
                   className={`text-center md:text-left md:px-5 ${i > 0 ? 'md:border-l md:border-slate-200/90' : ''
                     }`}
                 >
-                  <div className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
                     {s.n}
                   </div>
-                  <div className="mt-1.5 text-xs sm:text-base font-medium text-emerald-100">
+                  <div className="mt-1.5 text-xs sm:text-base font-medium text-brand-100">
                     {s.l}
                   </div>
                 </div>
@@ -130,7 +130,7 @@ export default function Stats() {
 //       <div className="container-app space-y-10">
 
 //         {/* Highlight Banner (Nebius "Reliable performance at scale") */}
-//         <div className="rounded-[28px] border border-brand-200/80 bg-gradient-to-r from-brand-50 via-emerald-50/60 to-brand-50/30 p-8 md:p-12 shadow-sm">
+//         <div className="rounded-[28px] border border-brand-200/80 bg-gradient-to-r from-brand-50 via-brand-50/60 to-brand-50/30 p-8 md:p-12 shadow-sm">
 //           <div className="text-center max-w-2xl mx-auto mb-10">
 //             <span className="chip-brand">Reliable Performance At Scale</span>
 //             <h3 className="mt-3 text-2xl md:text-3xl font-semibold tracking-tight text-slate-800">

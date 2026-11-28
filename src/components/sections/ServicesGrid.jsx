@@ -38,19 +38,19 @@ export default function ServicesGrid() {
           subtitle="Run each engagement on its own, or combine them into a predictable outbound sales engine. Every service is built to deliver qualified sales conversations."
         />
 
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {/* Render Core Hardcoded Services */}
           {CORE_SERVICES.map(({ slug, Icon, name, desc }) => (
             <Link
               key={slug}
               to={`/services/${slug}`}
-              className="group flex flex-col justify-between p-7 sm:p-8 rounded-[24px] bg-white border border-slate-200/70 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] hover:border-slate-300/80 transition-all"
+              className="group flex flex-col justify-between p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/70 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] hover:border-slate-300/80 transition-all"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-emerald-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-full bg-brand-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                   <Icon size={18} strokeWidth={2} />
                 </div>
-                <h3 className="text-lg font-semibold tracking-tight text-slate-800 group-hover:brand-text transition-colors">
+                <h3 className="text-base md:text-[16px] font-semibold tracking-tight text-slate-800 group-hover:brand-text transition-colors">
                   {name}
                 </h3>
                 <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
@@ -70,13 +70,13 @@ export default function ServicesGrid() {
             <Link
               key={svc.id}
               to={`/solutions/${svc.slug}`}
-              className="group flex flex-col justify-between p-7 sm:p-8 rounded-[24px] bg-white border border-dashed border-slate-300 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] hover:border-slate-400 transition-all"
+              className="group flex flex-col justify-between p-4 sm:p-5 rounded-2xl bg-white border border-dashed border-slate-300 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] hover:border-slate-400 transition-all"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-emerald-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-full bg-brand-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                   <Layers size={18} strokeWidth={2} />
                 </div>
-                <h3 className="text-lg font-semibold tracking-tight text-slate-800 group-hover:brand-text transition-colors">
+                <h3 className="text-base md:text-[16px] font-semibold tracking-tight text-slate-800 group-hover:brand-text transition-colors">
                   {svc.title}
                 </h3>
                 <p className="mt-2.5 text-sm text-slate-600 leading-relaxed line-clamp-3">
@@ -99,13 +99,13 @@ export default function ServicesGrid() {
           {/* Custom CTA card */}
           <Link
             to="/contact"
-            className="group flex flex-col justify-between p-7 sm:p-8 rounded-[24px] brand-tint-bg border border-brand-200/70 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] transition-all"
+            className="group flex flex-col justify-between p-4 sm:p-5 rounded-2xl brand-tint-bg border border-brand-200/70 shadow-[0_8px_28px_-8px_rgba(15,23,42,0.06)] hover:shadow-[0_14px_34px_-10px_rgba(15,23,42,0.1)] transition-all"
           >
             <div>
-              <div className="w-10 h-10 rounded-full bg-emerald-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+              <div className="w-10 h-10 rounded-full bg-brand-950 text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                 <ArrowRight size={18} strokeWidth={2} />
               </div>
-              <h3 className="text-lg font-semibold tracking-tight text-slate-800">
+              <h3 className="text-base md:text-[16px] font-semibold tracking-tight text-slate-800">
                 Need something custom?
               </h3>
               <p className="mt-2.5 text-sm text-slate-700 leading-relaxed">

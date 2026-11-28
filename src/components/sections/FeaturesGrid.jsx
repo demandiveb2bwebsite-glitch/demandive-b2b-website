@@ -8,7 +8,7 @@ export default function FeaturesGrid() {
         {
             title: 'Faster time to pipeline',
             desc: 'Rebuilt ICP and live multi-channel outbound running inside 14 days.',
-            gradient: 'from-green-100/50 via-green-100/40 to-white',
+            gradient: 'from-brand-100/50 via-brand-100/40 to-white',
             image: "https://i.pinimg.com/736x/a4/27/59/a42759a8daab9c2c11db2c0226e888a0.jpg",
             badge: 'Speed',
         },
@@ -16,7 +16,7 @@ export default function FeaturesGrid() {
             title: 'Top power. Zero surprises.',
             desc: 'Rigorous vetting before meetings land on your calendar. Zero vanity volume.',
 
-            gradient: 'from-emerald-50/20 via-white/20 to-slate-50/20',
+            gradient: 'from-brand-50/20 via-white/20 to-slate-50/20',
             image: "https://i.pinimg.com/736x/30/cb/65/30cb655836dc5c01ab2c332fd832a98c.jpg",
             badge: 'Verified',
             highlight: true,
@@ -53,7 +53,7 @@ export default function FeaturesGrid() {
                         {pillars.map((p, idx) => (
                             <div
                                 key={idx}
-                                className="card card-hover group relative flex flex-col justify-between overflow-hidden p-6 md:p-7 border border-slate-200/90 rounded-2xl bg-white"
+                                className="card card-hover group relative flex flex-col justify-between overflow-hidden p-4 md:p-5 border border-slate-200/90 rounded-2xl bg-white"
                             >
                                 {/* 1. Background Image Layer */}
                                 {p.image && (
@@ -97,7 +97,7 @@ export default function FeaturesGrid() {
                 </div>
 
                 <div className="mt-8">
-                    <div className="relative overflow-hidden rounded-[24px] md:rounded-[28px] border border-slate-200/90 bg-slate-50 p-7 md:p-10 shadow-sm">
+                    <div className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-slate-50 p-5 md:p-8 shadow-sm">
 
                         {/* 1. Background Image Layer */}
                         <img
@@ -109,13 +109,13 @@ export default function FeaturesGrid() {
                         {/* 2. Directional Gradient Overlay (keeps left text crisp, lets right bg peek through) */}
                         {/* <div className="absolute inset-0 bg-gradient-to-r from-slate-50/95 via-slate-50/85 to-blue-50/50 pointer-events-none" /> */}
 
-                        <div className="absolute inset-0 bg-emerald-500/50 pointer-events-none" />
+                        <div className="absolute inset-0 bg-brand-500/50 pointer-events-none" />
 
                         {/* 3. Main Content (relative z-10 keeps it above the bg layers) */}
                         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                             <div className="lg:col-span-7">
                                 {/* <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/95 border border-slate-200/80 text-slate-700 shadow-sm mb-4">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                                    <span className="w-1.5 h-1.5 rounded-full bg-brand-500" />
                                     Live Metrics
                                 </div> */}
                                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-white via-white/80 to-transparent text-slate-700 mb-6 animate-fade-up pointer-events-auto">
@@ -128,10 +128,10 @@ export default function FeaturesGrid() {
                                     Real-time visibility into qualified account reach, decision-maker verification, and show-up rates directly synced to your sales calendar.
                                 </p>
                                 <div className="mt-6 flex flex-wrap gap-3">
-                                    <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-xl">
+                                    <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-lg">
                                         Schedule discovery
                                     </Link>
-                                    <Link to="/case-studies" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-xl bg-white/90 backdrop-blur-sm">
+                                    <Link to="/case-studies" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-lg bg-white/90 backdrop-blur-sm">
                                         View client results
                                     </Link>
                                 </div>
@@ -149,7 +149,7 @@ export default function FeaturesGrid() {
                                             </div>
                                         </div>
                                         <div className="text-right">
-                                            <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200/70">
+                                            <span className="inline-flex items-center gap-1 text-xs font-semibold text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full border border-brand-200/70">
                                                 <TrendingUp size={12} /> +34% MoM
                                             </span>
                                             <div className="text-[11px] text-slate-400 mt-1">142 Qualified Calls</div>
@@ -166,15 +166,15 @@ export default function FeaturesGrid() {
                                             />
                                             <path
                                                 d="M0,55 Q50,45 80,50 T160,35 T220,20 T300,10"
-                                                stroke="#059669"
+                                                stroke="#5ea929"
                                                 strokeWidth="2.5"
                                                 strokeLinecap="round"
                                             />
-                                            <circle cx="300" cy="10" r="4" fill="#059669" />
+                                            <circle cx="300" cy="10" r="4" fill="#5ea929" />
                                             <defs>
                                                 <linearGradient id="sparkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                                                    <stop offset="0%" stopColor="#059669" stopOpacity="0.6" />
-                                                    <stop offset="100%" stopColor="#059669" stopOpacity="0.0" />
+                                                    <stop offset="0%" stopColor="#5ea929" stopOpacity="0.6" />
+                                                    <stop offset="100%" stopColor="#5ea929" stopOpacity="0.0" />
                                                 </linearGradient>
                                             </defs>
                                         </svg>

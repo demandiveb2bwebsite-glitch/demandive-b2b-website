@@ -32,7 +32,7 @@ export default function ServiceTemplate({
       <section className="pt-0 pb-8 bg-white">
         <div className="container-app max-w-[1500px]">
           {/* Main Hero Card */}
-          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-emerald-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
+          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-brand-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
             {/* 1. Background Image Layer */}
             <img
               src={subpage_hero_image}
@@ -40,12 +40,12 @@ export default function ServiceTemplate({
               className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
             />
 
-            {/* 2. Emerald Gradient Overlay */}
-            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+            {/* 2. Brand Gradient Overlay */}
+            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
-            {/* Ambient Emerald Glows */}
+            {/* Ambient Brand Glows */}
             <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
             {/* 3. Foreground Content */}
             <div className="relative z-10 max-w-3xl">
@@ -59,22 +59,22 @@ export default function ServiceTemplate({
               </div>
 
               {/* Pill badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 Specialized Service Program
               </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
                 {name}
               </h1>
               {tagline && (
-                <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-200 leading-relaxed max-w-2xl font-normal">
+                <p className="mt-5 text-base sm:text-lg md:text-lg text-slate-200 leading-relaxed max-w-2xl font-normal">
                   {tagline}
                 </p>
               )}
               <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-xl inline-flex items-center justify-center gap-2 shadow-sm">
+                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-lg inline-flex items-center justify-center gap-2 shadow-sm">
                   Book a consultation <ArrowRight size={14} />
                 </Link>
-                <Link to="/services" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-xl text-center bg-white/90 backdrop-blur-sm">
+                <Link to="/services" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-lg text-center bg-white/90 backdrop-blur-sm">
                   All services
                 </Link>
               </div>
@@ -86,7 +86,7 @@ export default function ServiceTemplate({
             {metrics.length > 0 ? (
               metrics.slice(0, 3).map((m, idx) => (
                 <div key={idx} className="flex flex-col items-start">
-                  <div className="text-3xl font-extrabold brand-text tracking-tight mb-2">
+                  <div className="text-3xl font-bold brand-text tracking-tight mb-2">
                     {m.n}
                   </div>
                   <h3 className="text-base font-semibold text-slate-800 tracking-tight">
@@ -146,7 +146,7 @@ export default function ServiceTemplate({
             />
             <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-4">
               {whatYouGet.map((item, i) => (
-                <div key={i} className="card p-6 rounded-[20px] border border-slate-200/90 bg-white flex items-start gap-4">
+                <div key={i} className="card p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-white flex items-start gap-4">
                   <div className="w-9 h-9 rounded-xl bg-brand-50 flex items-center justify-center shrink-0 mt-0.5 text-brand-600">
                     <CheckCircle2 size={18} />
                   </div>
@@ -169,7 +169,7 @@ export default function ServiceTemplate({
             />
             <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
               {process.map((p, i) => (
-                <div key={i} className="card p-7 rounded-[22px] border border-slate-200/90 bg-white flex flex-col justify-between">
+                <div key={i} className="card p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-white flex flex-col justify-between">
                   <div>
                     <span className="inline-flex items-center justify-center w-8 h-8 rounded-full brand-bg text-white text-xs font-semibold mb-4 shadow-sm">
                       {i + 1}

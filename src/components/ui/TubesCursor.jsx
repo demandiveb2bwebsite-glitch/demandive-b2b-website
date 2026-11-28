@@ -3,8 +3,8 @@ import React, { useEffect, useRef } from 'react'
 export default function TubesCursor({
   className = '',
   children,
-  tubeColors = ['#059669', '#5e72e4', '#8965e0'],
-  lightColors = ['#10b981', '#21d4fd', '#b721ff', '#f4d03f'],
+  tubeColors = ['#5ea929', '#5e72e4', '#8965e0'],
+  lightColors = ['#82d449', '#21d4fd', '#b721ff', '#f4d03f'],
   lightIntensity = 200,
 }) {
   const canvasRef = useRef(null)

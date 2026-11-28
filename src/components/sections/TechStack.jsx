@@ -19,12 +19,12 @@ export default function TechStack() {
         />
 
         {/* Outer Grayish Container matching the reference layout */}
-        <div className="mt-12 rounded-[28px] md:rounded-[32px] bg-gray-100 p-5 sm:p-8 md:p-10">
+        <div className="mt-12 rounded-[24px] md:rounded-[28px] bg-gray-100 p-4 sm:p-6 md:p-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {STACK.map((row) => (
               <div
                 key={row.cat}
-                className="rounded-[20px] md:rounded-[24px] bg-white border border-slate-200/70 p-6 sm:p-7 shadow-2xs flex flex-col justify-between"
+                className="rounded-[16px] md:rounded-[20px] bg-white border border-slate-200/70 p-4 sm:p-5 shadow-2xs flex flex-col justify-between"
               >
                 <div>
                   <h3 className="text-base sm:text-lg font-semibold tracking-tight text-slate-800">

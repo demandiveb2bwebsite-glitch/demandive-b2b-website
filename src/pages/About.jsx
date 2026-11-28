@@ -47,7 +47,7 @@ export default function About() {
       <section className="pt-0 pb-8 bg-white">
         <div className="container-app max-w-[1500px]">
           {/* Main Hero Card */}
-          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-emerald-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
+          <div className="subpage-hero-card relative overflow-hidden rounded-[24px] sm:rounded-[32px] bg-brand-950/80 text-white p-6 sm:p-10 md:p-14 shadow-nebius-hover">
             {/* 1. Background Image Layer */}
             <img
               src={subpage_hero_image}
@@ -55,30 +55,30 @@ export default function About() {
               className="absolute inset-0 h-full w-full object-cover opacity-55 pointer-events-none"
             />
 
-            {/* 2. Emerald Gradient Overlay */}
-            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-950/90 via-emerald-900/80 to-emerald-900/45 pointer-events-none" />
+            {/* 2. Brand Gradient Overlay */}
+            <div className="subpage-hero-overlay absolute inset-0 bg-gradient-to-r from-brand-950/90 via-brand-900/80 to-brand-900/45 pointer-events-none" />
 
-            {/* Ambient Emerald Glows */}
+            {/* Ambient Brand Glows */}
             <div className="absolute -right-16 -top-16 w-80 h-80 rounded-full brand-bg opacity-35 blur-3xl pointer-events-none" />
-            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-emerald-400 opacity-20 blur-3xl pointer-events-none" />
+            <div className="absolute -left-16 -bottom-16 w-80 h-80 rounded-full bg-brand-400 opacity-20 blur-3xl pointer-events-none" />
 
             {/* 3. Foreground Content */}
             <div className="relative z-10 max-w-6xl">
               {/* Pill badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
                 About Demandive
               </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-white tracking-tight text-balance leading-[1.12]">
                 We build the kind of B2B appointment engine that fills your sales calendar.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-4xl">
                 Demandive B2B is a specialized B2B appointment-generation partner. We help B2B software, fintech and enterprise teams reach the right accounts, generate qualified sales conversations, and book meetings that accelerate revenue.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-xl inline-flex items-center gap-2">
+                <Link to="/contact" className="btn-dark px-6 py-2.5 text-sm font-medium rounded-lg inline-flex items-center gap-2">
                   Contact our team <ArrowRight size={14} />
                 </Link>
-                <Link to="/services" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-xl bg-white/90 backdrop-blur-sm">
+                <Link to="/services" className="btn-secondary px-6 py-2.5 text-sm font-medium rounded-lg bg-white/90 backdrop-blur-sm">
                   Explore services
                 </Link>
               </div>
@@ -128,9 +128,9 @@ export default function About() {
           {/* Fact strip */}
           <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
             {FACTS.map((f) => (
-              <div key={f.l} className="card p-6 rounded-[20px] border border-slate-200/90 bg-slate-50/50">
+              <div key={f.l} className="card p-4 sm:p-6 rounded-2xl border border-slate-200/90 bg-slate-50/50">
                 <div className="text-xs uppercase tracking-wider text-slate-400 font-semibold">{f.l}</div>
-                <div className="mt-2 text-lg sm:text-xl font-semibold text-slate-800">{f.v}</div>
+                <div className="mt-2 text-base sm:text-lg font-semibold text-slate-800">{f.v}</div>
               </div>
             ))}
           </div>
@@ -147,7 +147,7 @@ export default function About() {
           />
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-4">
             {VALUES.map(({ Icon, t, d }) => (
-              <div key={t} className="card card-hover p-7 rounded-[22px] border border-slate-200/90 bg-white">
+              <div key={t} className="card card-hover p-4 sm:p-5 rounded-2xl border border-slate-200/90 bg-white">
                 <span className="icon-badge w-12 h-12 rounded-2xl mb-5"><Icon size={22} /></span>
                 <h3 className="text-lg font-semibold text-slate-800">{t}</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">{d}</p>
@@ -161,7 +161,7 @@ export default function About() {
       <section className="section bg-white">
         <div className="container-app">
           <div className="max-w-xl mx-auto">
-            <div className="card p-8 rounded-[24px] border border-slate-200/90 shadow-sm text-center sm:text-left sm:flex items-start gap-6 bg-gradient-to-b from-white to-slate-50/40">
+            <div className="card p-5 sm:p-8 rounded-3xl border border-slate-200/90 shadow-sm text-center sm:text-left sm:flex items-start gap-6 bg-gradient-to-b from-white to-slate-50/40">
               <span className="icon-badge !w-12 !h-12 rounded-2xl shrink-0 mb-4 sm:mb-0 mx-auto sm:mx-0">
                 <Globe size={24} className="brand-text" />
               </span>

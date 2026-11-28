@@ -34,14 +34,14 @@ export default function Hero() {
         <div className="container-app">
           <div className="max-w-4xl">
             {/* Pill badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-emerald-950 via-emerald-900/80 to-transparent text-emerald-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-brand-950 via-brand-900/80 to-transparent text-brand-200 shadow-md mb-6 animate-fade-up pointer-events-auto backdrop-blur-md">
               The Outbound Pipeline Engine
             </div>
 
             {/* Headline */}
             <h1 className="text-h1 font-semibold text-white tracking-tight text-balance leading-[1.08] select-none [text-shadow:0_2px_16px_rgba(0,0,0,0.8)]">
-              B2B Appointment Generation That <br className="hidden sm:inline" />
-              <span className="relative bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-200 bg-clip-text text-transparent [text-shadow:0_0_30px_rgba(16,185,129,0.35)]">
+              B2B Appointment <br className="hidden sm:inline" /> Generation That <br className="hidden sm:inline" />
+              <span className="relative bg-gradient-to-r from-brand-300 via-brand-400 to-teal-200 bg-clip-text text-transparent [text-shadow:0_0_30px_rgba(16,185,129,0.35)]">
                 Builds Your Sales Pipeline.
               </span>
             </h1>
@@ -55,14 +55,14 @@ export default function Hero() {
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pointer-events-auto">
               <Link
                 to="/contact"
-                className="btn btn-lg bg-emerald-600 hover:bg-emerald-500 text-white font-medium rounded-xl shadow-lg shadow-emerald-950/40 hover:-translate-y-0.5 transition-all"
+                className="btn btn-lg bg-brand-600 hover:bg-brand-500 text-white font-medium rounded-lg shadow-lg shadow-brand-950/40 hover:-translate-y-0.5 transition-all"
               >
                 Book a free consultation <ArrowRight size={16} />
               </Link>
 
               <Link
                 to="/services"
-                className="btn btn-lg bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-md rounded-xl font-medium hover:-translate-y-0.5 transition-all group"
+                className="btn btn-lg bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-md rounded-lg font-medium hover:-translate-y-0.5 transition-all group"
               >
                 Explore services
                 <ArrowUpRight

@@ -34,7 +34,7 @@ export default function LogoCloud() {
                     {v}
                   </span>
                   <span
-                    className="block h-1.5 w-1.5 rounded-full shrink-0 bg-emerald-500"
+                    className="block h-1.5 w-1.5 rounded-full shrink-0 bg-brand-500"
                   />
                 </div>
               ))}

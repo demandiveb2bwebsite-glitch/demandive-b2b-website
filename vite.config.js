@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     port: 5180,
     open: false,
-    allowedHosts: ["forward-website-timer-seminars.trycloudflare.com"],
+    allowedHosts: ["olympic-sells-beside-petroleum.trycloudflare.com"],
   },
   build: {
     outDir: 'dist',
