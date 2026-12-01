@@ -13,6 +13,7 @@ export default function CinematicMedia() {
                     <div className="px-5 sm:px-6 lg:px-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                         {/* Video Preview Container */}
                         <div className="lg:col-span-7 relative rounded-xl overflow-hidden bg-slate-900 aspect-video border border-slate-800 shadow-2xl">
+
                             <video
                                 className="h-full w-full object-cover"
                                 autoPlay

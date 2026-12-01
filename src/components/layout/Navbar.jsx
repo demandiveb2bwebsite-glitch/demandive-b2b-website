@@ -23,6 +23,7 @@ const NAV = [
   { to: '/brochure', label: 'Brochure' },
   { to: '/case-studies', label: 'Case Studies', featureKey: 'showCaseStudies' },
   { to: '/resources', label: 'Resources', featureKey: 'showResources' },
+  { to: '/pay-for-performance', label: 'Performance', featureKey: 'showPayForPerformance' },
   { to: '/contact', label: 'Contact' },
 ]
 
@@ -36,6 +37,7 @@ export default function Navbar() {
 
   const showCases = useFeature('showCaseStudies')
   const showResources = useFeature('showResources')
+  const showPerformance = useFeature('showPayForPerformance')
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 4)
@@ -68,6 +70,7 @@ export default function Navbar() {
   }, [])
 
   const visible = NAV.filter((n) => {
+    if (n.featureKey === 'showPayForPerformance') return showPerformance
     if (n.featureKey === 'showCaseStudies') return showCases
     if (n.featureKey === 'showResources') return showResources
     return true
@@ -100,7 +103,7 @@ export default function Navbar() {
                   >
                     <Link
                       to={item.to}
-                      className="flex items-center gap-1.5 px-3.5 py-1.5 text-[14px] font-medium text-slate-700 hover:text-slate-800 rounded-full hover:bg-slate-100 transition-colors"
+                      className="flex items-center gap-1.5 px-3.5 py-1.5 text-[14px] font-medium text-slate-700 hover:text-slate-800 rounded-lg hover:bg-slate-100 transition-colors"
                     >
                       {item.label}
                       <ChevronDown size={14} className={`transition-transform duration-200 ${menu ? 'rotate-180' : ''}`} />
@@ -112,7 +115,7 @@ export default function Navbar() {
                     to={item.to}
                     end={item.to === '/'}
                     className={({ isActive }) =>
-                      `px-3.5 py-1.5 text-[14px] font-medium rounded-full transition-colors ${isActive ? 'text-slate-800 bg-slate-100/90 font-semibold' : 'text-slate-700 hover:text-slate-800 hover:bg-slate-100'
+                      `px-3.5 py-1.5 text-[14px] font-medium rounded-lg transition-colors ${isActive ? 'text-slate-800 bg-slate-100/90 font-semibold' : 'text-slate-700 hover:text-slate-800 hover:bg-slate-100'
                       }`
                     }
                   >

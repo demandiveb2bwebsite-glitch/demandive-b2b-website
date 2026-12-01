@@ -85,6 +85,13 @@ export default function Footer() {
           <div className="col-span-6 md:col-span-2">
             <h3 className="text-sm font-bold text-slate-950">Company</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-700 font-medium">
+              {settings?.features?.showPayForPerformance && (
+                <li>
+                  <Link to="/pay-for-performance" className="hover:text-brand-700 transition-colors">
+                    Pay for Performance
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link to="/about" className="hover:text-brand-700 transition-colors">
                   About us

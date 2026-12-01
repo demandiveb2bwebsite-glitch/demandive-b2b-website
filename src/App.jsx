@@ -20,6 +20,7 @@ const ContentSyndication = lazy(() =>
   import('./pages/services/ContentSyndication.jsx')
 )
 const CustomService = lazy(() => import('./pages/CustomService.jsx'))
+const PayForPerformance = lazy(() => import('./pages/PayForPerformance.jsx'))
 const CaseStudies = lazy(() => import('./pages/CaseStudies.jsx'))
 const Resources = lazy(() => import('./pages/Resources.jsx'))
 const Brochure = lazy(() => import('./pages/Brochure.jsx'))
@@ -57,6 +58,7 @@ export default function App() {
             />
             {/* Dynamic admin-managed service pages */}
             <Route path="/solutions/:slug" element={<CustomService />} />
+            <Route path="/pay-for-performance" element={<PayForPerformance />} />
             <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/resources" element={<Resources />} />
             <Route path="/brochure" element={<Brochure />} />

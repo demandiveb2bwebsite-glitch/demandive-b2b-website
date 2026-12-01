@@ -60,6 +60,7 @@ export async function getSiteSettings() {
 export const defaultSiteSettings = {
   theme: 'green', // green | blue | red | violet | amber | ink
   features: {
+    showPayForPerformance: true,
     showTestimonials: true,
     showCaseStudies: true,
     showStats: true,
